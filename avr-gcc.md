@@ -1,5 +1,3 @@
-# AVR-GCC
-
 ### via homebrew
 
     ## tap the repository

@@ -1,5 +1,3 @@
-# AVR tools
-
 Includes:
 * [[AVR-GCC toolchain|avr-gcc]]
 * a [[fork|avr-bootloadhid]] of [bootloadHID](https://github.com/ajd4096/bootloadHID)

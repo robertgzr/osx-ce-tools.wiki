@@ -1,5 +1,3 @@
-# Sublime Text 3 with SublimeAVR
-
 If you don't have PackageControl. [Get it here.](https://packagecontrol.io/installation)
 
 ### Install SublimeAVR

@@ -1,5 +1,3 @@
-# bootloadHID
-
 ### Build from source
 
 0. `brew install libusb libusb-compat`

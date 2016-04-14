@@ -1,4 +1,4 @@
-### Welcome to the osx-ce-tools wiki!
+Welcome to the osx-ce-tools wiki!
 
 ## Content
 
