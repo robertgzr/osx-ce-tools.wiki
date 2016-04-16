@@ -2,11 +2,13 @@
 
 *You need to have [homebrew](http://brew.sh/) installed on your system!*
 
+```shell
     ## tap the repository:
     $ brew tap osx-cross/avr
 
     ## install latest avr-gcc:
     $ brew install avr-libc
+```
 
 This will pull the dependencies `avr-binutils` and `avr-gcc`.
 
