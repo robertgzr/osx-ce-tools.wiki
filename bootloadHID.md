@@ -9,4 +9,4 @@
 
 Homebrew takes care of installing dependencies...
 
-`brew install --HEAD https://raw.githubusercontent.com/robertgzr/osx-ce-tools/master/bootloadhid.rb`
+`brew install --HEAD https://raw.githubusercontent.com/robertgzr/homebrew-tap/master/bootloadhid.rb`
